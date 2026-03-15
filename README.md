@@ -1,6 +1,6 @@
 # murmur
 
-A CLI speech-to-text tool using local Whisper. Record from your microphone, transcribe locally, and optionally copy to clipboard.
+**Your voice, your machine, nowhere else.** A CLI speech-to-text tool that runs Whisper locally — no cloud, no API keys, no audio leaving your device. Record, transcribe, done.
 
 ## Installation
 
